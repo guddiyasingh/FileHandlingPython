@@ -1,1 +1,2 @@
 It is a file.txt file
+it is a second file in this folder.
