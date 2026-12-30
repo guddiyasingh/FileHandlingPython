@@ -1,4 +1,2 @@
-Hello How are you?
-I am good
-Guddiya is my name
-Welcome to this course
+Hello world!
+This is a new line.
